@@ -52,7 +52,7 @@ export const LanguageSelector = ({
             class="usa-button usa-language__link ${buttonTypeClass}"
             aria-expanded="false"
             aria-controls="${languageOptionsId}"
-            aria-label="Change the language of this page"
+            aria-label="Languages: change the language of this page"
           >
             Languages
             ${
