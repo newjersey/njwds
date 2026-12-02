@@ -1,0 +1,23 @@
+{
+  "color": {
+    "$type": "color",
+    "gray-5": {
+      "$value": "#f0f0f0"
+    },
+    "gray-10": {
+      "$value": "#e6e6e6"
+    },
+    "gray-30": {
+      "$value": "#adadad"
+    },
+    "gray-50": {
+      "$value": "#757575"
+    },
+    "gray-70": {
+      "$value": "#454545"
+    },
+    "gray-90": {
+      "$value": "#1b1b1b"
+    }
+  }
+}
