@@ -1,0 +1,137 @@
+{
+  "color": {
+    "$type": "color",
+    "cyan-5": {
+      "$value": "#e7f6f8"
+    },
+    "cyan-20": {
+      "$value": "#99deea"
+    },
+    "cyan-vivid-30v": {
+      "$value": "#00bde3"
+    },
+    "cyan-vivid-40v": {
+      "$value": "#009ec1"
+    },
+    "blue-cool-60": {
+      "$value": "#2e6276"
+    },
+    "red-warm-10": {
+      "$value": "#f4e3db"
+    },
+    "red-warm-30v": {
+      "$value": "#f39268"
+    },
+    "red-warm-50v": {
+      "$value": "#d54309"
+    },
+    "red-60v": {
+      "$value": "#b50909"
+    },
+    "red-70": {
+      "$value": "#6f3331"
+    },
+    "yellow-5": {
+      "$value": "#faf3d1"
+    },
+    "yellow-10v": {
+      "$value": "#fee685"
+    },
+    "gold-20v": {
+      "$value": "#ffbe2e"
+    },
+    "gold-30v": {
+      "$value": "#e5a000"
+    },
+    "gold-50v": {
+      "$value": "#936f38"
+    },
+    "green-cool-5": {
+      "$value": "#ecf3ec"
+    },
+    "green-cool-20v": {
+      "$value": "#70e17b"
+    },
+    "green-cool-40v": {
+      "$value": "#00a91c"
+    },
+    "green-cool-50v": {
+      "$value": "#008817"
+    },
+    "green-cool-60v": {
+      "$value": "#216e1f"
+    },
+    "red-warm-60v": {
+      "$value": "#9c3d10"
+    },
+    "red-warm-80": {
+      "$value": "#332d29"
+    },
+    "info-lighter": {
+      "$value": "{color.cyan-5}"
+    },
+    "info-light": {
+      "$value": "{color.cyan-20}"
+    },
+    "info": {
+      "$value": "{color.cyan-vivid-30v}"
+    },
+    "info-dark": {
+      "$value": "{color.cyan-vivid-40v}"
+    },
+    "info-darker": {
+      "$value": "{color.blue-cool-60}"
+    },
+    "error-lighter": {
+      "$value": "{color.red-warm-10}"
+    },
+    "error-light": {
+      "$value": "{color.red-warm-30v}"
+    },
+    "error": {
+      "$value": "{color.red-warm-50v}"
+    },
+    "error-dark": {
+      "$value": "{color.red-60v}"
+    },
+    "error-darker": {
+      "$value": "{color.red-70}"
+    },
+    "warning-lighter": {
+      "$value": "{color.yellow-5}"
+    },
+    "warning-light": {
+      "$value": "{color.yellow-10v}"
+    },
+    "warning": {
+      "$value": "{color.gold-20v}"
+    },
+    "warning-dark": {
+      "$value": "{color.gold-30v}"
+    },
+    "warning-darker": {
+      "$value": "{color.gold-50v}"
+    },
+    "success-lighter": {
+      "$value": "{color.green-cool-5}"
+    },
+    "success-light": {
+      "$value": "{color.green-cool-20v}"
+    },
+    "success": {
+      "$value": "{color.green-cool-40v}"
+    },
+    "success-dark": {
+      "$value": "{color.green-cool-50v}"
+    },
+    "success-darker": {
+      "$value": "{color.green-cool-60v}"
+    },
+    "emergency": {
+      "$value": "{color.red-warm-60v}"
+    },
+    "emergency-dark": {
+      "$value": "{color.red-warm-80}"
+    }
+  }
+}

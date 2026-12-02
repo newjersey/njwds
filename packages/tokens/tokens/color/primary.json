@@ -1,0 +1,53 @@
+{
+  "color": {
+    "$type": "color",
+    "blue-5v": {
+      "$value": "#e8f5ff"
+    },
+    "blue-10v": {
+      "$value": "#cfe8ff"
+    },
+    "blue-20v": {
+      "$value": "#a1d3ff"
+    },
+    "blue-50v": {
+      "$value": "#0076d6"
+    },
+    "blue-warm-60v": {
+      "$value": "#0050d8"
+    },
+    "blue-60v": {
+      "$value": "#005ea2"
+    },
+    "blue-70v": {
+      "$value": "#0b4778"
+    },
+    "blue-80v": {
+      "$value": "#112f4e"
+    },
+    "primary-lightest": {
+      "$value": "{color.blue-5v}"
+    },
+    "primary-lighter": {
+      "$value": "{color.blue-10v}"
+    },
+    "primary-light": {
+      "$value": "{color.blue-20v}"
+    },
+    "primary": {
+      "$value": "{color.blue-50v}"
+    },
+    "primary-vivid": {
+      "$value": "{color.blue-warm-60v}"
+    },
+    "primary-dark": {
+      "$value": "{color.blue-60v}"
+    },
+    "primary-darker": {
+      "$value": "{color.blue-70v}"
+    },
+    "primary-darkest": {
+      "$value": "{color.blue-80v}"
+    }
+  }
+}
