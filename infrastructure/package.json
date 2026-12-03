@@ -14,7 +14,7 @@
   "license": "MIT",
   "type": "commonjs",
   "dependencies": {
-    "aws-cdk-lib": "^2.263.0",
+    "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1"
   },
   "devDependencies": {
