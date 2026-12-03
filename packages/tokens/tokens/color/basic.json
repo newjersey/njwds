@@ -1,0 +1,38 @@
+{
+  "color": {
+    "$type": "color",
+    "red": {
+      "$value": "#e52207"
+    },
+    "orange": {
+      "$value": "#e66f0e"
+    },
+    "gold": {
+      "$value": "#ffbe2e"
+    },
+    "yellow": {
+      "$value": "#fee685"
+    },
+    "green": {
+      "$value": "#538200"
+    },
+    "mint": {
+      "$value": "#04c585"
+    },
+    "cyan": {
+      "$value": "#009ec1"
+    },
+    "blue": {
+      "$value": "{color.blue-50v}"
+    },
+    "indigo": {
+      "$value": "#676cc8"
+    },
+    "violet": {
+      "$value": "#8168b3"
+    },
+    "magenta": {
+      "$value": "#d72d79"
+    }
+  }
+}
