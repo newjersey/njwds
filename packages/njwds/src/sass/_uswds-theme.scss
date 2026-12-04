@@ -151,6 +151,16 @@
     responsive: true,
   ),
   $theme-show-notifications: false,
+
+  // Generic line-height utilities
+  $line-height-manual-values: (
+    "1": 1em,
+    "2": 1.2em,
+    "3": 1.4em,
+    "4": 1.5em,
+    "5": 1.6em,
+    "6": 1.8em,
+  ),
   /*
   ----------------------------------------
   Component settings
