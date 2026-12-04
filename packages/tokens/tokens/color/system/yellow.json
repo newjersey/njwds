@@ -1,0 +1,11 @@
+{
+  "color": {
+    "$type": "color",
+    "yellow-5": {
+      "$value": "#faf3d1"
+    },
+    "yellow-10v": {
+      "$value": "#fee685"
+    }
+  }
+}

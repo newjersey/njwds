@@ -1,0 +1,32 @@
+{
+  "color": {
+    "$type": "color",
+    "blue-cool-60": {
+      "$value": "#2e6276"
+    },
+    "blue-5v": {
+      "$value": "#e8f5ff"
+    },
+    "blue-10v": {
+      "$value": "#cfe8ff"
+    },
+    "blue-20v": {
+      "$value": "#a1d3ff"
+    },
+    "blue-50v": {
+      "$value": "#0076d6"
+    },
+    "blue-60v": {
+      "$value": "#005ea2"
+    },
+    "blue-70v": {
+      "$value": "#0b4778"
+    },
+    "blue-80v": {
+      "$value": "#112f4e"
+    },
+    "blue-warm-60v": {
+      "$value": "#0050d8"
+    }
+  }
+}

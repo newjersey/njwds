@@ -1,0 +1,14 @@
+{
+  "color": {
+    "$type": "color",
+    "gold-20v": {
+      "$value": "#ffbe2e"
+    },
+    "gold-30v": {
+      "$value": "#e5a000"
+    },
+    "gold-50v": {
+      "$value": "#936f38"
+    }
+  }
+}

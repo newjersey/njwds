@@ -1,0 +1,29 @@
+{
+  "color": {
+    "$type": "color",
+    "red-50v": {
+      "$value": "#e52207"
+    },
+    "red-60v": {
+      "$value": "#b50909"
+    },
+    "red-70": {
+      "$value": "#6f3331"
+    },
+    "red-warm-10": {
+      "$value": "#f4e3db"
+    },
+    "red-warm-30v": {
+      "$value": "#f39268"
+    },
+    "red-warm-50v": {
+      "$value": "#d54309"
+    },
+    "red-warm-60v": {
+      "$value": "#9c3d10"
+    },
+    "red-warm-80": {
+      "$value": "#332d29"
+    }
+  }
+}

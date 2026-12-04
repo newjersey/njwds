@@ -1,0 +1,17 @@
+{
+  "color": {
+    "$type": "color",
+    "cyan-5": {
+      "$value": "#e7f6f8"
+    },
+    "cyan-20": {
+      "$value": "#99deea"
+    },
+    "cyan-vivid-30v": {
+      "$value": "#00bde3"
+    },
+    "cyan-vivid-40v": {
+      "$value": "#009ec1"
+    }
+  }
+}
