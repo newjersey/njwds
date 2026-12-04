@@ -1,0 +1,71 @@
+{
+  "color": {
+    "$type": "color",
+    "info-lighter": {
+      "$value": "{color.cyan-5}"
+    },
+    "info-light": {
+      "$value": "{color.cyan-20}"
+    },
+    "info": {
+      "$value": "{color.cyan-vivid-30v}"
+    },
+    "info-dark": {
+      "$value": "{color.cyan-vivid-40v}"
+    },
+    "info-darker": {
+      "$value": "{color.blue-cool-60}"
+    },
+    "error-lighter": {
+      "$value": "{color.red-warm-10}"
+    },
+    "error-light": {
+      "$value": "{color.red-warm-30v}"
+    },
+    "error": {
+      "$value": "{color.red-warm-50v}"
+    },
+    "error-dark": {
+      "$value": "{color.red-60v}"
+    },
+    "error-darker": {
+      "$value": "{color.red-70}"
+    },
+    "warning-lighter": {
+      "$value": "{color.yellow-5}"
+    },
+    "warning-light": {
+      "$value": "{color.yellow-10v}"
+    },
+    "warning": {
+      "$value": "{color.gold-20v}"
+    },
+    "warning-dark": {
+      "$value": "{color.gold-30v}"
+    },
+    "warning-darker": {
+      "$value": "{color.gold-50v}"
+    },
+    "success-lighter": {
+      "$value": "{color.green-cool-5}"
+    },
+    "success-light": {
+      "$value": "{color.green-cool-20v}"
+    },
+    "success": {
+      "$value": "{color.green-cool-40v}"
+    },
+    "success-dark": {
+      "$value": "{color.green-cool-50v}"
+    },
+    "success-darker": {
+      "$value": "{color.green-cool-60v}"
+    },
+    "emergency": {
+      "$value": "{color.red-warm-60v}"
+    },
+    "emergency-dark": {
+      "$value": "{color.red-warm-80}"
+    }
+  }
+}

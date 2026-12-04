@@ -1,0 +1,8 @@
+{
+  "color": {
+    "$type": "color",
+    "violet-50": {
+      "$value": "#8168b3"
+    }
+  }
+}

@@ -135,9 +135,7 @@ export const LandingLayout = () => {
     <header class="usa-header usa-header--extended">
       <div class="usa-navbar">
         <div class="usa-logo" id="extended-logo">
-          <em class="usa-logo__text"
-            ><a href="/" title="Home" aria-label="Home">Project title</a></em
-          >
+          <em class="usa-logo__text"><a href="/">Project title</a></em>
         </div>
         <button class="usa-menu-btn">Menu</button>
       </div>

@@ -12,7 +12,11 @@ npm install @newjersey/tokens --save
 
 ## Usage
 
-Each token category is available as a standalone file, and every format also ships a combined file with every token in the system. The categories today are `typography` (font family, font size, font weight, line height, and measure), `color`, and `breakpoint` — see [Breakpoints](#breakpoints) below for a caveat on that category.
+Each token category is available as a standalone file, and every format also ships a combined file with every token in the system. The categories are:
+
+- `typography`: font family, font size, font weight, line height, and measure tokens
+- `color`: Grove's theme (`base`, `primary`), state (`info`, `error`, `warning`, `success`, `emergency`), and basic (`red`, `blue`, …) colors, plus the system color palette they're drawn from (`blue-50v`, `gray-cool-90`, …)
+- `breakpoints`: responsive breakpoint widths
 
 ### CSS
 
@@ -31,6 +35,8 @@ Custom properties are declared on both `:root` and `:host`, so they're available
   line-height: var(--grove-line-height-3);
 }
 ```
+
+Theme, state, and basic color properties reference the palette property they come from (for example, `--grove-color-primary: var(--grove-color-blue-50v);`), so `color.css` already includes every palette property its aliases point to.
 
 ### Sass
 
@@ -66,30 +72,22 @@ Then `@use` the file by its partial name (no leading underscore, no extension):
 
 ```js
 import typography from "@newjersey/tokens/json/typography.json";
-// or: import tokens from "@newjersey/tokens/json/tokens.json";
+import tokens from "@newjersey/tokens/json/tokens.json";
 
-typography["font-size"].md; // "1.13rem"
+typography["font-size"].md; // "1.375rem"
+tokens.color.primary; // "#0076d6"
 ```
 
-### Breakpoints
-
-The `breakpoint` category mirrors USWDS's standard breakpoint scale, so consumers
-using these tokens outside of Grove's own Sass/USWDS pipeline have one place to
-find the same values — for a `postcss-custom-media` config, another build tool's
-breakpoint config, or JS reading the custom property at runtime via
-`getComputedStyle`.
-
-They are **not** meant to drive `@media` queries directly: CSS custom properties
-can't appear in a media feature condition (`@media (min-width: var(--grove-breakpoint-tablet))`
-is invalid CSS by spec, not by browser support). Inside `@newjersey/njwds` itself,
-components use USWDS's own `at-media()` Sass mixin for breakpoint-dependent styling,
-since USWDS's grid and responsive utility classes are built against its own internal
-breakpoint scale and aren't swappable — these tokens happen to match that scale today,
-but aren't the mechanism njwds relies on internally.
+JSON values are fully resolved: aliases like `primary` contain the final hex value, not a reference.
 
 ## Development
 
 Token source files live in `tokens/**/*.json`, written in [DTCG](https://design-tokens.github.io/community-group/format/) format (`$value`/`$type`). Which category each token belongs to — and therefore which per-category output files get generated — is defined in `config/outputs.js`; the Style Dictionary build config itself lives in `config/style-dictionary.config.js`.
+
+Color tokens are split into two layers:
+
+- `tokens/color/system/*.json` is the palette: every hex value in the system, named after its [USWDS system color token](https://designsystem.digital.gov/design-tokens/color/system-tokens/) (`blue-50v`, `indigo-50`). This is the only color directory that contains hex values, and each hex value appears once.
+- `base.json`, `primary.json`, `state.json`, and `basic.json` contain only aliases into the palette (`"primary": { "$value": "{color.blue-50v}" }`). To add a named color, add its palette token to `system/*.json` first if it isn't there, then alias it.
 
 ```bash
 npm run tokens:build   # clean and build build/css, build/scss, build/json

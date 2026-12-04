@@ -1,0 +1,23 @@
+{
+  "color": {
+    "$type": "color",
+    "green-50v": {
+      "$value": "#538200"
+    },
+    "green-cool-5": {
+      "$value": "#ecf3ec"
+    },
+    "green-cool-20v": {
+      "$value": "#70e17b"
+    },
+    "green-cool-40v": {
+      "$value": "#00a91c"
+    },
+    "green-cool-50v": {
+      "$value": "#008817"
+    },
+    "green-cool-60v": {
+      "$value": "#216e1f"
+    }
+  }
+}
