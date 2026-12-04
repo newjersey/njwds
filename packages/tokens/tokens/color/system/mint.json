@@ -1,0 +1,8 @@
+{
+  "color": {
+    "$type": "color",
+    "mint-30v": {
+      "$value": "#04c585"
+    }
+  }
+}

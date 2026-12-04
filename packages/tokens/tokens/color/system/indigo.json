@@ -1,0 +1,8 @@
+{
+  "color": {
+    "$type": "color",
+    "indigo-50": {
+      "$value": "#676cc8"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "color": {
+    "$type": "color",
+    "primary-lightest": {
+      "$value": "{color.blue-5v}"
+    },
+    "primary-lighter": {
+      "$value": "{color.blue-10v}"
+    },
+    "primary-light": {
+      "$value": "{color.blue-20v}"
+    },
+    "primary": {
+      "$value": "{color.blue-50v}"
+    },
+    "primary-vivid": {
+      "$value": "{color.blue-warm-60v}"
+    },
+    "primary-dark": {
+      "$value": "{color.blue-60v}"
+    },
+    "primary-darker": {
+      "$value": "{color.blue-70v}"
+    },
+    "primary-darkest": {
+      "$value": "{color.blue-80v}"
+    }
+  }
+}

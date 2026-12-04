@@ -1,11 +1,29 @@
 {
   "color": {
     "$type": "color",
-    "black": {
-      "$value": "#000000"
+    "base-lightest": {
+      "$value": "{color.gray-cool-5}"
     },
-    "white": {
-      "$value": "#ffffff"
+    "base-lighter": {
+      "$value": "{color.gray-cool-10}"
+    },
+    "base-light": {
+      "$value": "{color.gray-cool-20}"
+    },
+    "base": {
+      "$value": "{color.gray-cool-50}"
+    },
+    "base-dark": {
+      "$value": "{color.gray-cool-60}"
+    },
+    "base-darker": {
+      "$value": "{color.gray-cool-70}"
+    },
+    "base-darkest": {
+      "$value": "{color.gray-cool-90}"
+    },
+    "ink": {
+      "$value": "{color.gray-cool-90}"
     }
   }
 }

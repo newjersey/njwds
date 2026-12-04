@@ -1,0 +1,38 @@
+{
+  "color": {
+    "$type": "color",
+    "red": {
+      "$value": "{color.red-50v}"
+    },
+    "orange": {
+      "$value": "{color.orange-40v}"
+    },
+    "gold": {
+      "$value": "{color.gold-20v}"
+    },
+    "yellow": {
+      "$value": "{color.yellow-10v}"
+    },
+    "green": {
+      "$value": "{color.green-50v}"
+    },
+    "mint": {
+      "$value": "{color.mint-30v}"
+    },
+    "cyan": {
+      "$value": "{color.cyan-vivid-40v}"
+    },
+    "blue": {
+      "$value": "{color.blue-50v}"
+    },
+    "indigo": {
+      "$value": "{color.indigo-50}"
+    },
+    "violet": {
+      "$value": "{color.violet-50}"
+    },
+    "magenta": {
+      "$value": "{color.magenta-50v}"
+    }
+  }
+}
