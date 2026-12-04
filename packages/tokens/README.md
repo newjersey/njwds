@@ -86,8 +86,8 @@ Token source files live in `tokens/**/*.json`, written in [DTCG](https://design-
 
 Color tokens are split into two layers:
 
-- `tokens/color/system.json` is the palette: every hex value in the system, named after its [USWDS system color token](https://designsystem.digital.gov/design-tokens/color/system-tokens/) (`blue-50v`, `indigo-50`). This is the only color file that contains hex values, and each hex value appears once.
-- `base.json`, `primary.json`, `state.json`, and `basic.json` contain only aliases into the palette (`"primary": { "$value": "{color.blue-50v}" }`). To add a named color, add its palette token to `system.json` first if it isn't there, then alias it.
+- `tokens/color/system/*.json` is the palette: every hex value in the system, named after its [USWDS system color token](https://designsystem.digital.gov/design-tokens/color/system-tokens/) (`blue-50v`, `indigo-50`). This is the only color directory that contains hex values, and each hex value appears once.
+- `base.json`, `primary.json`, `state.json`, and `basic.json` contain only aliases into the palette (`"primary": { "$value": "{color.blue-50v}" }`). To add a named color, add its palette token to `system/*.json` first if it isn't there, then alias it.
 
 ```bash
 npm run tokens:build   # clean and build build/css, build/scss, build/json

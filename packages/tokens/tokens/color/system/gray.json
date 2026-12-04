@@ -7,59 +7,23 @@
     "white": {
       "$value": "#ffffff"
     },
-    "gray-1": {
-      "$value": "#fcfcfc"
-    },
-    "gray-2": {
-      "$value": "#f9f9f9"
-    },
-    "gray-3": {
-      "$value": "#f6f6f6"
-    },
-    "gray-4": {
-      "$value": "#f3f3f3"
-    },
     "gray-5": {
       "$value": "#f0f0f0"
     },
     "gray-10": {
       "$value": "#e6e6e6"
     },
-    "gray-20": {
-      "$value": "#c9c9c9"
-    },
     "gray-30": {
       "$value": "#adadad"
-    },
-    "gray-40": {
-      "$value": "#919191"
     },
     "gray-50": {
       "$value": "#757575"
     },
-    "gray-60": {
-      "$value": "#5c5c5c"
-    },
     "gray-70": {
       "$value": "#454545"
     },
-    "gray-80": {
-      "$value": "#2e2e2e"
-    },
     "gray-90": {
       "$value": "#1b1b1b"
-    },
-    "gray-cool-1": {
-      "$value": "#fbfcfd"
-    },
-    "gray-cool-2": {
-      "$value": "#f7f9fa"
-    },
-    "gray-cool-3": {
-      "$value": "#f5f6f7"
-    },
-    "gray-cool-4": {
-      "$value": "#f1f3f6"
     },
     "gray-cool-5": {
       "$value": "#edeff0"
@@ -70,12 +34,6 @@
     "gray-cool-20": {
       "$value": "#c6cace"
     },
-    "gray-cool-30": {
-      "$value": "#a9aeb1"
-    },
-    "gray-cool-40": {
-      "$value": "#8d9297"
-    },
     "gray-cool-50": {
       "$value": "#71767a"
     },
@@ -84,9 +42,6 @@
     },
     "gray-cool-70": {
       "$value": "#3d4551"
-    },
-    "gray-cool-80": {
-      "$value": "#2d2e2f"
     },
     "gray-cool-90": {
       "$value": "#1c1d1f"
