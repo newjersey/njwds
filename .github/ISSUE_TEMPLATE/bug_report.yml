@@ -1,0 +1,195 @@
+name: Bug report
+description: Something in Grove isn't working as documented or expected
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. The more specific you are, the faster we can reproduce and fix it.
+
+        **Security issue?** Don't file it here. Report vulnerabilities privately and review: https://github.com/newjersey/njwds/blob/main/SECURITY.md
+
+  - type: checkboxes
+    id: prechecks
+    attributes:
+      label: Before you file
+      options:
+        - label: I searched existing issues and this hasn't been reported.
+          required: true
+        - label: I reproduced this on the latest published version of Grove (or noted below why I can't upgrade).
+          required: false
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One or two sentences on what's wrong.
+      placeholder: The Accordion doesn't announce its expanded state to screen readers.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Where does the problem show up? Pick all that apply.
+      multiple: true
+      options:
+        - Component (visual / layout)
+        - Component (JavaScript behavior)
+        - Design tokens
+        - Sass / CSS output
+        - TypeScript types / React usage
+        - Packaging / install / build (npm, CDN, bundler)
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: component
+    attributes:
+      label: Component(s) affected
+      placeholder: Accordion, Header, Button
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: Grove version
+      description: From your package.json, lockfile, or CDN URL.
+      placeholder: "e.g. 2.4.1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install
+    attributes:
+      label: How are you using Grove?
+      multiple: true
+      options:
+        - npm package (compiled CSS/JS)
+        - npm package (Sass source)
+        - CDN
+        - React / TypeScript
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps starting from a clean page. Include the markup or code you used.
+      placeholder: |
+        1. Add `<div class="...">` with ...
+        2. Tab to the trigger and press Enter
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should happen? Link the Grove docs page if it describes this.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happens instead? Include console errors or build output if any.
+      render: text
+    validations:
+      required: true
+
+  - type: input
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: A CodePen, StackBlitz, or small repo that shows the bug with nothing else on the page. This is the single most helpful thing you can give us.
+      placeholder: https://codepen.io/...
+    validations:
+      required: false
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Browser and OS
+      description: Include versions. Note if it only happens in some of them.
+      placeholder: |
+        Broken: Safari 18 / macOS 15, Chrome 131 / Android 15
+        Works: Chrome 131 / Windows 11
+    validations:
+      required: true
+
+  - type: dropdown
+    id: a11y
+    attributes:
+      label: Is this an accessibility issue?
+      options:
+        - "No"
+        - "Yes: fails a WCAG success criterion"
+        - "Yes: problem for assistive technology users, not sure about WCAG"
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: a11y_details
+    attributes:
+      label: Accessibility details
+      description: If yes or not sure, list the assistive tech and browser combo (e.g. NVDA 2024.4 + Firefox, VoiceOver + iOS Safari), keyboard-only behavior, and the WCAG criterion if you know it (e.g. 4.1.2 Name, Role, Value).
+    validations:
+      required: false
+
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      description: How much does this affect the people using your site?
+      options:
+        - Blocks users from completing a task, no workaround
+        - Blocks users, but a workaround exists
+        - Degraded experience, task still possible
+        - Cosmetic
+        - Affects developers only (build, types, docs)
+    validations:
+      required: true
+
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Workaround
+      description: If you've patched around this, show us how. It helps other teams in the meantime.
+    validations:
+      required: false
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots, recordings, or logs
+      description: Drag files in here. For screen reader bugs, a short recording with audio or a transcript of what was announced helps a lot.
+    validations:
+      required: false
+
+  - type: input
+    id: project
+    attributes:
+      label: Agency / project (optional)
+      description: Helps us gauge reach and follow up.
+      placeholder: "e.g. NJ Office of Innovation, Business Portal"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd be willing to open a PR to fix this.
+          required: false
