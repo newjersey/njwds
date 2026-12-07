@@ -71,7 +71,6 @@ body:
       multiple: true
       options:
         - npm package (compiled CSS/JS)
-        - npm package (Sass source)
         - CDN
         - React / TypeScript
         - Other
@@ -111,7 +110,7 @@ body:
     id: repro
     attributes:
       label: Minimal reproduction
-      description: A CodePen, StackBlitz, or small repo that shows the bug with nothing else on the page. This is the single most helpful thing you can give us.
+      description: A CodePen or small repo that shows the bug with nothing else on the page. This is the single most helpful thing you can give us.
       placeholder: https://codepen.io/...
     validations:
       required: false
