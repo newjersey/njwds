@@ -2,6 +2,8 @@
     Design System ESLint Configuration
     Standardized for Web Components & Lit
 */
+// For more info, see https://github.com/storybookjs/eslint-plugin-storybook#configuration-flat-config-format
+import storybook from "eslint-plugin-storybook";
 import eslint from "@eslint/js";
 import tseslint from "typescript-eslint";
 import prettierConfig from "eslint-config-prettier";
@@ -104,4 +106,5 @@ export default defineConfig([
 
   // 5. Formatting (Always last)
   prettierConfig,
+  ...storybook.configs["flat/recommended"],
 ]);

@@ -31,7 +31,7 @@ export const Default: Story = {
   },
 };
 
-export const helperText: Story = {
+export const HelperText: Story = {
   args: {
     label: "Radio Label",
     tile: false,
@@ -64,7 +64,7 @@ export const Error: Story = {
   },
 };
 
-export const labelDescription: Story = {
+export const LabelDescription: Story = {
   args: {
     label: "Radio Label",
     tile: false,

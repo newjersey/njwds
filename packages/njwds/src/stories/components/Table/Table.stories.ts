@@ -61,7 +61,7 @@ export const Compact: Story = {
   },
 };
 
-export const noBorder: Story = {
+export const NoBorder: Story = {
   args: {
     border: false,
     compact: false,

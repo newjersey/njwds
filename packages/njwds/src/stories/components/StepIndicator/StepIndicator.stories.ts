@@ -35,7 +35,7 @@ export const Default: Story = {
   },
 };
 
-export const noLabels: Story = {
+export const NoLabels: Story = {
   args: {
     title: "{title}",
     label: "{label}",
@@ -57,7 +57,7 @@ export const Centered: Story = {
   },
 };
 
-export const counters: Story = {
+export const Counters: Story = {
   args: {
     title: "{title}",
     label: "{label}",
@@ -68,7 +68,7 @@ export const counters: Story = {
   },
 };
 
-export const smallCounters: Story = {
+export const SmallCounters: Story = {
   args: {
     title: "{title}",
     label: "{label}",

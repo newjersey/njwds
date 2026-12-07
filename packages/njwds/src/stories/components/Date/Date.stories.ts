@@ -28,7 +28,7 @@ export const Error: Story = {
   },
 };
 
-export const helperText: Story = {
+export const HelperText: Story = {
   args: {
     required: false,
     helperText: true,

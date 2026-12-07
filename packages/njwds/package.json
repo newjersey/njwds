@@ -72,10 +72,10 @@
     "@axe-core/playwright": "^4.14.1",
     "@lit/react": "^1.0.8",
     "@playwright/test": "^1.65.2",
-    "@storybook/addon-a11y": "^10.6.9",
-    "@storybook/addon-docs": "^10.6.9",
-    "@storybook/addon-vitest": "^10.6.9",
-    "@storybook/web-components-vite": "^10.6.9",
+    "@storybook/addon-a11y": "^11.0.3",
+    "@storybook/addon-docs": "^11.0.3",
+    "@storybook/addon-vitest": "^11.0.3",
+    "@storybook/web-components-vite": "^11.0.3",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitest/browser": "^5.0.3",
@@ -89,8 +89,9 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sass": "^1.108.2",
-    "storybook": "^10.6.3",
-    "vite": "^8.4.1"
+    "storybook": "^11.0.3",
+    "vite": "^8.4.1",
+    "eslint-plugin-storybook": "11.0.3"
   },
   "files": [
     "dist",

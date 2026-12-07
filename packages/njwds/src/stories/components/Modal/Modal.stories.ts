@@ -58,7 +58,7 @@ export const Large: Story = {
   },
 };
 
-export const forceAction: Story = {
+export const ForceAction: Story = {
   args: {
     size: "large",
     forceAction: true,

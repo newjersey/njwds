@@ -17,7 +17,7 @@ export const Default: Story = {
   },
 };
 
-export const customSizing: Story = {
+export const CustomSizing: Story = {
   args: {
     content: true,
     customSizing: true,

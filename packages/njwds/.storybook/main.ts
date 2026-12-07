@@ -1,5 +1,5 @@
 import type { StorybookConfig } from "@storybook/web-components-vite";
-import path from "node:path";
+import path, { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { resolveUswdsRoot } from "../build-scripts/resolve-uswds-root.ts";
 
@@ -11,11 +11,11 @@ const scssLoadPaths = [path.resolve(__dirname, "../src/sass"), path.join(uswdsRo
 const config: StorybookConfig = {
   stories: ["../src/**/*.mdx", "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)"],
   addons: [
-    "@storybook/addon-vitest",
+    getAbsolutePath("@storybook/addon-vitest"),
     // "@storybook/addon-a11y",
-    "@storybook/addon-docs",
+    getAbsolutePath("@storybook/addon-docs"),
   ],
-  framework: "@storybook/web-components-vite",
+  framework: getAbsolutePath("@storybook/web-components-vite"),
   staticDirs: ["../public", "../dist"],
 
   async viteFinal(config) {
@@ -38,3 +38,11 @@ const config: StorybookConfig = {
 };
 
 export default config;
+
+/**
+ * This function is used to resolve the absolute path of a package.
+ * It is needed in projects that are set up within a monorepo.
+ */
+function getAbsolutePath(value: string): string {
+  return dirname(fileURLToPath(import.meta.resolve(`${value}/package.json`)));
+}
