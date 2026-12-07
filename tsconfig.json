@@ -39,6 +39,11 @@
       "@stories/*": ["./packages/njwds/src/stories/*"]
     }
   },
-  "include": ["packages/**/*.ts", "eslint.config.ts", "types/declarations.d.ts"],
+  "include": [
+    "packages/**/*.ts",
+    "packages/njwds/.storybook/*.ts",
+    "eslint.config.ts",
+    "types/declarations.d.ts"
+  ],
   "exclude": ["node_modules", "**/dist/**", "**/build/**"]
 }

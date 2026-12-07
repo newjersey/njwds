@@ -65,7 +65,7 @@ export const HelperText: Story = {
   },
 };
 
-export const characterCounter: Story = {
+export const CharacterCounter: Story = {
   args: {
     label: "Textarea label",
     required: false,

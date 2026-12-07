@@ -38,7 +38,7 @@ export const External: Story = {
   },
 };
 
-export const forceVisited: Story = {
+export const ForceVisited: Story = {
   args: {
     label: "Link text",
     mode: "light",
