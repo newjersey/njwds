@@ -1,0 +1,86 @@
+name: Feature request
+description: Propose a new component, variant, token, or capability for Grove
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping Grove grow. The best requests start from a real problem on a real site, not a solution. Tell us what your users need, and we'll work out together whether Grove should solve it and how.
+
+  - type: checkboxes
+    id: prechecks
+    attributes:
+      label: Before you file
+      options:
+        - label: I searched existing issues and discussions, and this hasn't been requested.
+          required: true
+        - label: I checked the Grove docs, and nothing that exists today (including a variant or composition of existing components) covers this.
+          required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of request is this?
+      options:
+        - New component
+        - New variant or option for an existing component
+        - New or changed design token
+        - Utility class / layout helper
+        - Developer experience (packaging, types, build, CDN)
+        - Documentation or guidance
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: component
+    attributes:
+      label: Related component(s)
+      description: If this extends or touches existing components, name them.
+      placeholder: Card, Alert
+    validations:
+      required: false
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are your users or engineers trying to do, and what gets in the way today? Describe the need, not the solution.
+      placeholder: Residents filling out a multi-page application can't tell how many steps are left, and our usability testing showed people abandoning at step 3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: What you're doing today
+      description: How are you handling this now? Custom CSS, a one-off component, a third-party library, nothing? Links or code snippets help.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What would you like Grove to provide? Sketches, mockups, Figma links, or example markup are welcome.
+    validations:
+      required: false
+
+  - type: textarea
+    id: prior_art
+    attributes:
+      label: Prior art
+      description: Has another design system solved this? (e.g. USWDS, GOV.UK Design System, other state systems.) Links help us avoid reinventing.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd be willing to help design, build, or test this.
+          required: false
+        - label: I can share user research or usability findings that support this.
+          required: false
