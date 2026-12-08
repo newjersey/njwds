@@ -6,7 +6,11 @@ import { resolveUswdsRoot } from "../build-scripts/resolve-uswds-root.ts";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const uswdsRoot = resolveUswdsRoot(import.meta.url);
-const scssLoadPaths = [path.resolve(__dirname, "../src/sass"), path.join(uswdsRoot, "packages")];
+const scssLoadPaths = [
+  path.resolve(__dirname, "../src/sass"),
+  path.join(uswdsRoot, "packages"),
+  path.resolve(__dirname, "node_modules"),
+];
 
 const config: StorybookConfig = {
   stories: ["../src/**/*.mdx", "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)"],
