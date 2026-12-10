@@ -290,7 +290,7 @@ function handler(event) {
       }),
     );
 
-    // CloudWatch alarms for error rates
+    // CloudWatch metrics and alarms for error rates
     const distributionMetricDimensions = {
       DistributionId: this.distribution.distributionId,
       Region: "Global",
@@ -312,14 +312,18 @@ function handler(event) {
       period: cdk.Duration.minutes(5),
     });
 
-    new cloudwatch.Alarm(this, "GroveCdn4xxErrorAlarm", {
-      alarmName: "grove-cdn-4xx-errors",
-      alarmDescription: "Alert on high 4xx error rate",
-      metric: fourXxErrorRateMetric,
-      threshold: 5,
-      evaluationPeriods: 2,
-      comparisonOperator: cloudwatch.ComparisonOperator.GREATER_THAN_THRESHOLD,
-    });
+    /*
+      Commenting out this alarm because we have low adoption which causes frequent
+      false positives. Bring it back when adoption increases.
+    */
+    // new cloudwatch.Alarm(this, "GroveCdn4xxErrorAlarm", {
+    //   alarmName: "grove-cdn-4xx-errors",
+    //   alarmDescription: "Alert on high 4xx error rate",
+    //   metric: fourXxErrorRateMetric,
+    //   threshold: 5,
+    //   evaluationPeriods: 2,
+    //   comparisonOperator: cloudwatch.ComparisonOperator.GREATER_THAN_THRESHOLD,
+    // });
 
     new cloudwatch.Alarm(this, "GroveCdn5xxErrorAlarm", {
       alarmName: "grove-cdn-5xx-errors",
@@ -328,6 +332,7 @@ function handler(event) {
       threshold: 1,
       evaluationPeriods: 2,
       comparisonOperator: cloudwatch.ComparisonOperator.GREATER_THAN_THRESHOLD,
+      treatMissingData: cloudwatch.TreatMissingData.NOT_BREACHING,
     });
 
     // CloudWatch dashboard for CDN health monitoring
