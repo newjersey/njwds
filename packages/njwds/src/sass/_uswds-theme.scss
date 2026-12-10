@@ -11,7 +11,7 @@
   $theme-color-base-lightest: "gray-cool-5",
   $theme-color-base-lighter: "gray-cool-10",
   $theme-color-base-light: "gray-cool-20",
-  $theme-color-base: "gray-cool-50",
+  $theme-color-base: tokens.$grove-color-base,
   $theme-color-base-dark: "gray-cool-60",
   $theme-color-base-darker: "gray-cool-70",
   $theme-color-base-darkest: "gray-cool-90",
