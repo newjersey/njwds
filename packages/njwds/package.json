@@ -1,6 +1,6 @@
 {
   "name": "@newjersey/njwds",
-  "version": "2.12.2",
+  "version": "2.12.3",
   "description": "NJ Web Design Standards",
   "main": "index.js",
   "type": "module",
@@ -90,9 +90,9 @@
     "postcss-csso": "^6.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "storybook": "^11.0.3",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "files": [
     "dist",
