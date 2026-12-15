@@ -6,7 +6,7 @@
 }
 
 .usa-radio__label::before {
-  box-shadow: 0 0 0 2px color($theme-color-base);
+  box-shadow: 0 0 0 2px $theme-color-base;
 }
 
 // Radio & Checkbox tile variants

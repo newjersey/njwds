@@ -1,4 +1,5 @@
-@use "@newjersey/tokens/scss/_tokens.scss" as tokens;
+// @use "@newjersey/tokens/scss/_tokens.scss" as tokens;
+@use "../../../tokens/build/scss/_tokens.scss" as tokens; // replace when we're ready for a breaking change
 
 @use "uswds-core" with (
   /*
