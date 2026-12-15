@@ -51,6 +51,8 @@ export default defineConfig({
         // Component stylesheets use relative paths for Grove's own Sass and bare names
         // only for USWDS modules, so the USWDS load path is all they need
         loadPaths: [path.join(resolveUswdsRoot(import.meta.url), "packages")],
+        // USWDS calls color.alpha() when a theme color is a hex (e.g. $theme-color-base from tokens)
+        silenceDeprecations: ["color-opacity"],
       },
     },
   },
