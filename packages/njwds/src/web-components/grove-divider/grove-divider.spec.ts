@@ -7,33 +7,19 @@
  * against the USWDS theme and the tokens package drifting apart.
  */
 import { describe, expect, test } from "vitest";
-import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { resolveUswdsRoot } from "../../../build-scripts/resolve-uswds-root.js";
+import { compileAsConsumer } from "../../../build-scripts/compile-as-consumer.js";
 
 const componentDir = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(componentDir, "../../..");
 const tokensJsonPath = path.resolve(projectRoot, "../tokens/build/json/tokens.json");
 
-// Compiles in a child process; see build-scripts/compile-sass-as-consumer.mjs for why.
-function compileDividerStylesheet(): string {
-  return execFileSync(
-    process.execPath,
-    [
-      path.join(projectRoot, "build-scripts/compile-sass-as-consumer.mjs"),
-      path.join(componentDir, "grove-divider.scss"),
-      path.join(resolveUswdsRoot(import.meta.url), "packages"),
-    ],
-    { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 },
-  );
-}
-
 describe("grove-divider stylesheet", () => {
   test("falls back from --grove-divider-color to --grove-color-base to a base color matching tokens", () => {
     const tokens = JSON.parse(readFileSync(tokensJsonPath, "utf8"));
-    const css = compileDividerStylesheet();
+    const css = compileAsConsumer(path.join(componentDir, "grove-divider.scss"));
 
     expect(css).toContain(
       `border-top: 1px solid var(--grove-divider-color, var(--grove-color-base, ${tokens.color.base}));`,
