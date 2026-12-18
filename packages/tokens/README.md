@@ -2,7 +2,7 @@
 
 Design tokens for [Grove](https://grove.nj.gov) (NJWDS), built with [Style Dictionary](https://styledictionary.com/) and published as CSS custom properties, Sass variables, and JSON.
 
-Most projects will get these tokens for free through the `@newjersey/njwds` package rather than installing this one directly. Install `@newjersey/tokens` on its own only if you need the raw token values outside of Grove.
+Install `@newjersey/tokens` on its own only if you need the raw token values outside of Grove.
 
 ## Installation
 
