@@ -27,7 +27,8 @@ const USWDS_NAME_FOR_TOKEN: Record<string, string> = {
   "cyan-vivid-40v": "cyan-40v",
 };
 
-// Color tokens with no USWDS counterpart, each with the reason it has none.
+// Color tokens with no USWDS counterpart, each with the reason it has none. A USWDS
+// color set to false (unused) counts as no counterpart, since it has no value.
 const NO_USWDS_EQUIVALENT: Record<string, string> = {};
 
 describe("color tokens match the USWDS theme", () => {
@@ -52,6 +53,10 @@ describe("color tokens match the USWDS theme", () => {
       uswdsColors[uswdsName],
       `no USWDS color named "${uswdsName}"; map it in USWDS_NAME_FOR_TOKEN or list it in NO_USWDS_EQUIVALENT with a reason`,
     ).toBe(value.toLowerCase());
+  });
+
+  test("tokens.json has color tokens to compare", () => {
+    expect(Object.keys(colorTokens).length).toBeGreaterThan(0);
   });
 
   test("every exception entry is still a color token", () => {
