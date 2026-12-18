@@ -1,0 +1,22 @@
+// Prints every USWDS color (system palette, Grove's theme, and basic colors) as
+// `--<name>: #AARRGGBB;`, for theme-token-parity.spec.ts to compare with the design
+// tokens. Compiled by readUswdsColors() in compile-as-consumer.ts; not shipped.
+@use "sass:color";
+@use "sass:map";
+@use "sass:meta";
+@use "../src/sass/uswds-theme";
+@use "uswds-core" as uswds;
+
+$all-colors: map.merge(
+  map.merge(uswds.$all-color-shortcodes, uswds.$project-color-shortcodes),
+  uswds.$tokens-color-basic
+);
+
+.probe {
+  // USWDS sets unused colors to false; those have no value to compare.
+  @each $name, $value in $all-colors {
+    @if meta.type-of($value) == color {
+      --#{$name}: #{color.ie-hex-str($value)};
+    }
+  }
+}
