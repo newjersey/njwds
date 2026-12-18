@@ -2,10 +2,9 @@
  * Divider color fallback chain
  *
  * The divider's color resolves, in order: --grove-divider-color (component override),
- * --grove-color-base (from @newjersey/tokens' CSS, when a consumer loads it), then a
- * hex compiled in from the tokens package's Sass. Today that hex matches USWDS's
- * gray-cool-50, so only comparing against the tokens build output proves the value
- * comes from tokens rather than USWDS.
+ * --grove-color-base (from @newjersey/tokens' CSS, when a consumer loads it), then
+ * USWDS's compiled base color. Grove's Sass doesn't import tokens, so this guards
+ * against the USWDS theme and the tokens package drifting apart.
  */
 import { describe, expect, test } from "vitest";
 import { execFileSync } from "node:child_process";
@@ -32,7 +31,7 @@ function compileDividerStylesheet(): string {
 }
 
 describe("grove-divider stylesheet", () => {
-  test("falls back from --grove-divider-color to --grove-color-base to the tokens base color", () => {
+  test("falls back from --grove-divider-color to --grove-color-base to a base color matching tokens", () => {
     const tokens = JSON.parse(readFileSync(tokensJsonPath, "utf8"));
     const css = compileDividerStylesheet();
 

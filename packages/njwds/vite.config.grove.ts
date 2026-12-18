@@ -152,16 +152,9 @@ export default defineConfig({
         /**
          * Silence SASS deprecation warnings from upstream dependencies
          *
-         * Matches original Gulp silenceDeprecations configuration, plus color-opacity:
-         * USWDS calls color.alpha() when a theme color is a hex (e.g. $theme-color-base from tokens)
+         * Matches original Gulp silenceDeprecations configuration
          */
-        silenceDeprecations: [
-          "color-functions",
-          "global-builtin",
-          "legacy-js-api",
-          "if-function",
-          "color-opacity",
-        ],
+        silenceDeprecations: ["color-functions", "global-builtin", "legacy-js-api", "if-function"],
       },
     },
   },
