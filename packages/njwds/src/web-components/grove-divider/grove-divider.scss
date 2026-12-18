@@ -6,7 +6,7 @@
 
 .grove-divider {
   border: 0;
-  border-top: 1px solid var(--grove-divider-color, #{color("base")});
+  border-top: 1px solid var(--grove-divider-color, var(--grove-color-base, #{color("base")}));
   margin-block: var(--grove-divider-margin-block, #{units(3)});
   margin-inline: var(--grove-divider-margin-inline, #{units(2.5)});
   @include at-media("tablet") {
