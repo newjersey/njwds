@@ -17,6 +17,9 @@ const config: StorybookConfig = {
   ],
   framework: getAbsolutePath("@storybook/web-components-vite"),
   staticDirs: ["../public", "../dist"],
+  // Our demo stories are lit-html functions with no custom element or manifest, so the
+  // docgen server can't build "Show code" snippets for them. Keep the in-browser renderer.
+  features: { docgenServer: false },
 
   async viteFinal(config) {
     // Make sure css.preprocessorOptions.scss.quietDeps is applied
