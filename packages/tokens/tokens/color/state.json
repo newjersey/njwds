@@ -8,10 +8,10 @@
       "$value": "{color.cyan-20}"
     },
     "info": {
-      "$value": "{color.cyan-vivid-30v}"
+      "$value": "{color.cyan-30v}"
     },
     "info-dark": {
-      "$value": "{color.cyan-vivid-40v}"
+      "$value": "{color.cyan-40v}"
     },
     "info-darker": {
       "$value": "{color.blue-cool-60}"
