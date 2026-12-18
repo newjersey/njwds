@@ -20,13 +20,6 @@ const buildScriptsDir = path.dirname(fileURLToPath(import.meta.url));
 const tokensJsonPath = path.resolve(buildScriptsDir, "../../tokens/build/json/tokens.json");
 const colorTokens: Record<string, string> = JSON.parse(readFileSync(tokensJsonPath, "utf8")).color;
 
-// Tokens named differently from USWDS. USWDS has no "cyan-vivid-*"; it calls them
-// cyan-30v and cyan-40v.
-const USWDS_NAME_FOR_TOKEN: Record<string, string> = {
-  "cyan-vivid-30v": "cyan-30v",
-  "cyan-vivid-40v": "cyan-40v",
-};
-
 // Color tokens with no USWDS counterpart, each with the reason it has none. A USWDS
 // color set to false (unused) counts as no counterpart, since it has no value.
 const NO_USWDS_EQUIVALENT: Record<string, string> = {};
@@ -39,19 +32,17 @@ describe("color tokens match the USWDS theme", () => {
   }, 30_000);
 
   test.each(Object.entries(colorTokens))("color token %s matches USWDS", (name, value) => {
-    const uswdsName = USWDS_NAME_FOR_TOKEN[name] ?? name;
-
     if (name in NO_USWDS_EQUIVALENT) {
       expect(
-        uswdsColors[uswdsName],
+        uswdsColors[name],
         `"${name}" is listed in NO_USWDS_EQUIVALENT but USWDS has it`,
       ).toBeUndefined();
       return;
     }
 
     expect(
-      uswdsColors[uswdsName],
-      `no USWDS color named "${uswdsName}"; map it in USWDS_NAME_FOR_TOKEN or list it in NO_USWDS_EQUIVALENT with a reason`,
+      uswdsColors[name],
+      `no USWDS color named "${name}"; rename the token to match USWDS or list it in NO_USWDS_EQUIVALENT with a reason`,
     ).toBe(value.toLowerCase());
   });
 
@@ -60,8 +51,6 @@ describe("color tokens match the USWDS theme", () => {
   });
 
   test("every exception entry is still a color token", () => {
-    const exceptions = [...Object.keys(USWDS_NAME_FOR_TOKEN), ...Object.keys(NO_USWDS_EQUIVALENT)];
-
-    expect(exceptions.filter((name) => !(name in colorTokens))).toEqual([]);
+    expect(Object.keys(NO_USWDS_EQUIVALENT).filter((name) => !(name in colorTokens))).toEqual([]);
   });
 });
