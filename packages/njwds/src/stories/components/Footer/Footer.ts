@@ -135,8 +135,10 @@ export const Footer = ({ variant }: FooterProps) => {
           </div>
           <div class="mobile-lg:grid-col-4">
             <address class="usa-footer__address">
-              <div class="grid-row grid-gap-2">
-                <div class="grid-col-auto mobile-lg:grid-col-12 desktop:grid-col-auto">
+              <div class="grid-row">
+                <div
+                  class="grid-col-auto mobile-lg:grid-col-12 desktop:grid-col-auto padding-right-2"
+                >
                   <div class="usa-footer__contact-info">
                     <a href="tel:1-800-555-5555">(800) CALL-GOVT</a>
                   </div>

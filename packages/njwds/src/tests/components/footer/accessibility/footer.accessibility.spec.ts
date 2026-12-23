@@ -65,4 +65,17 @@ test.describe("Footer responsive layout", () => {
       );
     });
   }
+
+  for (const width of [320, 1280]) {
+    test(`Slim separates the phone and email at ${width}px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(`${STORYBOOK_URL}/iframe.html?id=components-footer--slim&viewMode=story`);
+
+      const links = page.locator(".usa-footer__address a");
+      const phone = await links.first().boundingBox();
+      const email = await links.last().boundingBox();
+
+      expect(email!.x).toBeGreaterThan(phone!.x + phone!.width);
+    });
+  }
 });
