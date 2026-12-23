@@ -46,7 +46,7 @@ export const Footer = ({ variant }: FooterProps) => {
           <div class="grid-row grid-gap">
             <div class="tablet:grid-col-8">
               <nav class="usa-footer__nav" aria-label="Footer navigation">
-                <div class="grid-row mobile-lg:grid-gap-4">
+                <div class="grid-row grid-gap-4">
                   <div class="mobile-lg:grid-col-6 desktop:grid-col-3">
                     <section
                       class="usa-footer__primary-content usa-footer__primary-content--collapsible"
@@ -100,8 +100,16 @@ export const Footer = ({ variant }: FooterProps) => {
               <div class="usa-sign-up">
                 <h3 class="usa-sign-up__heading">Sign up</h3>
                 <form class="usa-form" action="POST">
-                  <label class="usa-label" for="sb-email" id="">Your email address</label>
-                  <input class="usa-input" id="sb-email" name="email" type="email" />
+                  <label class="usa-label" for="sb-email" id="sb-email-label"
+                    >Your email address</label
+                  >
+                  <input
+                    class="usa-input"
+                    id="sb-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                  />
                   <button class="usa-button" type="submit">Sign up</button>
                 </form>
               </div>
@@ -117,7 +125,7 @@ export const Footer = ({ variant }: FooterProps) => {
         <div class="usa-footer__primary-container grid-row">
           <div class="mobile-lg:grid-col-8">
             <nav class="usa-footer__nav" aria-label="Footer navigation">
-              <ul class="grid-row mobile-lg:grid-gap">
+              <ul class="grid-row grid-gap">
                 <li class="mobile-lg:grid-col-6 desktop:grid-col-auto usa-footer__primary-content">
                   <a class="usa-footer__primary-link" href="#!">Primary link</a>
                 </li>
@@ -129,7 +137,7 @@ export const Footer = ({ variant }: FooterProps) => {
           </div>
           <div class="mobile-lg:grid-col-4">
             <address class="usa-footer__address">
-              <div class="grid-row mobile-lg:grid-gap">
+              <div class="grid-row grid-gap">
                 <div class="grid-col-auto mobile-lg:grid-col-12 desktop:grid-col-auto">
                   <div class="usa-footer__contact-info">
                     <a href="tel:1-800-555-5555">(800) CALL-GOVT</a>
@@ -137,7 +145,7 @@ export const Footer = ({ variant }: FooterProps) => {
                 </div>
                 <div class="grid-col-auto mobile-lg:grid-col-12 desktop:grid-col-auto">
                   <div class="usa-footer__contact-info">
-                    <a href="#!">info@agency.gov</a>
+                    <a href="mailto:info@agency.gov">info@agency.gov</a>
                   </div>
                 </div>
               </div>
@@ -173,7 +181,7 @@ export const Footer = ({ variant }: FooterProps) => {
       <div class="usa-footer__secondary-section">
         <div class="grid-container">
           <div class="grid-row grid-gap">
-            <div class="usa-footer__logo grid-row mobile-lg:grid-col-6 mobile-lg:grid-gap-2">
+            <div class="usa-footer__logo grid-row mobile-lg:grid-col-6 grid-gap-2">
               <div class="mobile-lg:grid-col-auto">
                 <img class="usa-footer__logo-img" src="./img/logo-img.png" alt="" />
               </div>
