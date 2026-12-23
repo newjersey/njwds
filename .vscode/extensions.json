@@ -2,6 +2,9 @@
   "recommendations": [
     "editorconfig.editorconfig",
     "esbenp.prettier-vscode",
-    "dbaeumer.vscode-eslint"
+    "dbaeumer.vscode-eslint",
+    "runem.lit-plugin",
+    "vitest.explorer",
+    "ms-playwright.playwright"
   ]
 }
