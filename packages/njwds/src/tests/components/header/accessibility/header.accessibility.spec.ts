@@ -6,6 +6,10 @@ const TEST_CASES = [
     url: `/iframe.html?id=components-header--default&viewMode=story`,
   },
   {
+    name: "default with logo",
+    url: `/iframe.html?id=components-header--default&viewMode=story&args=logo:true`,
+  },
+  {
     name: "extended",
     url: `/iframe.html?id=components-header--extended&viewMode=story`,
   },
