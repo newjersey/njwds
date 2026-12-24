@@ -25,6 +25,7 @@ export const Default: Story = {
   args: {
     megamenu: false,
     variant: "Default",
+    logo: false,
   },
 };
 
@@ -32,6 +33,7 @@ export const Megamenu: Story = {
   args: {
     megamenu: true,
     variant: "Default",
+    logo: false,
   },
 };
 
@@ -39,5 +41,6 @@ export const Extended: Story = {
   args: {
     megamenu: false,
     variant: "Extended",
+    logo: false,
   },
 };
