@@ -8,6 +8,19 @@
   // }
 } // .usa-header--extended
 
+.usa-logo__text {
+  a {
+    display: flex;
+    align-items: center;
+  }
+
+  // Adding support for logo images with proper spacing and sizing
+  img {
+    margin-right: units(1);
+    max-height: 2.25rem;
+  }
+}
+
 .usa-nav__submenu {
   @include at-media($theme-header-min-width) {
     border: units(2px) solid color("primary-darker");

@@ -3,12 +3,24 @@ import { html } from "lit";
 export interface HeaderProps {
   variant: "Default" | "Extended";
   megamenu: boolean;
+  logo: boolean;
   toggleValue?: string;
 }
 
-export const Header = ({ variant, megamenu, toggleValue }: HeaderProps) => {
+export const Header = ({ variant, megamenu, toggleValue, logo }: HeaderProps) => {
   // Creates a unique ID for toggles to work for "docs" view in Storybook
   const instanceId = toggleValue ?? `acc-${crypto.randomUUID()}`;
+
+  const logoHtml = html`
+    <div class="usa-logo" id="basic-logo">
+      <em class="usa-logo__text">
+        <a href="/">
+          ${logo ? html`<img src="./img/circle-124.png" alt="Blue circle placeholder image representing the logo" />` : ""}
+          Project title
+        </a>
+      </em>
+    </div>
+  `;
 
   const searchform = html`
     <form class="usa-search usa-search--small" role="search">
@@ -112,10 +124,7 @@ export const Header = ({ variant, megamenu, toggleValue }: HeaderProps) => {
     <header class="usa-header usa-header--basic">
       <div class="usa-nav-container">
         <div class="usa-navbar">
-          <div class="usa-logo" id="basic-logo">
-            <em class="usa-logo__text"><a href="/">Project title</a></em>
-          </div>
-          <!--usa-logo-->
+          ${logoHtml}
           <button class="usa-menu-btn">Menu</button>
         </div>
         <!--/.usa-navbar-->
@@ -143,10 +152,7 @@ export const Header = ({ variant, megamenu, toggleValue }: HeaderProps) => {
     <header class="usa-header usa-header--extended">
       <div class="usa-nav-container">
         <div class="usa-navbar">
-          <div class="usa-logo" id="extended-logo">
-            <em class="usa-logo__text"><a href="/">Project title</a></em>
-          </div>
-          <!--/.usa-logo-->
+          ${logoHtml}
           <button class="usa-menu-btn">Menu</button>
         </div>
         <!--/.usa-navbar-->
