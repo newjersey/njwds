@@ -77,7 +77,7 @@
     "@storybook/addon-a11y": "^11.0.7",
     "@storybook/addon-docs": "^11.0.7",
     "@storybook/addon-vitest": "^11.0.7",
-    "@storybook/web-components-vite": "^11.0.7",
+    "@storybook/web-components-vite": "^11.1.0",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitest/browser": "^5.0.3",
